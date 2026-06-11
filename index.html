@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html>
+  <head>
+	<title>Themes</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<meta name="description" content="Explore multiple website color themes and instantly preview how different palettes can transform the look and feel of a webpage." />
+	<meta name="keywords" content="color themes, theme switcher, website themes, color palette, web design, user interface, UI design, theme preview, design inspiration, responsive design, JavaScript, DOM manipulation, interactive webpage, Tailwind CSS, frontend development, web development, dark mode, light mode, color schemes, website customization" />
+	<meta name="author" content="Madhushree Rasal" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css" integrity="sha512-kJlvECunwXftkPwyvHbclArO8wszgBGisiLeuDFwNM8ws+wKIw0sv1os3ClWZOcrEB2eRXULYUsm8OVRGJKwGA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  </head>
+  <body id="bg">
+	<nav id="nav" class="block w-full px-4 py-2 mx-auto shadow-md rounded-md lg:px-8 lg:py-1">
+	  <div class="container flex flex-wrap items-center justify-between mx-auto">
+		<a href="#" class="mr-4 block cursor-pointer py-1.5 pr-5 text-base font-semibold">
+		  Color Themes
+		</a>
+	 
+		<div class="hidden lg:block">
+		  <ul class="flex flex-col gap-2 mt-2 mb-4 lg:mb-0 lg:mt-0 lg:flex-row lg:items-center lg:gap-6">
+			<li class="flex items-center p-1 text-sm gap-x-2">
+			  
+			  <button class="px-1 py-1 mx-1" type="button" 
+			  onclick="document.getElementById('bg').style='background-color:#F3E6C4; color:white;';
+			  document.getElementById('card').style='background-color:#DAA06D; box-shadow:4px 4px 3px #6E260E;';
+			  document.getElementById('nav').style='background-color:#DAA06D; color:white; box-shadow:3px 3px 2px #6E260E;';
+			  document.getElementById('button').style='background-color:#6E260E;';">
+			  Cozy Wood
+			  </button>
+			</li>
+			<li class="flex items-center p-1 text-sm gap-x-2 ">
+			  
+			  <button class="px-1 py-1 mx-1" type="button" 
+			  onclick="document.getElementById('bg').style='background-color:#e6ffff';
+			  document.getElementById('card').style='background-color:#B8E1FF; box-shadow:3px 3px 3px #004475;';
+			  document.getElementById('nav').style='background-color:#B8E1FF; box-shadow:3px 3px 3px #004475;';
+			  document.getElementById('button').style='background-color:#004475;';">
+			  Ocean Light
+			  </button>
+			</li>
+			<li class="flex items-center p-1 text-sm gap-x-2 ">
+			  
+			  <button class="px-1 py-1 mx-1" type="button" 
+			  onclick="document.getElementById('bg').style='background-color:#C6F1C6; color: #6E260E;';
+			  document.getElementById('card').style='background-color:#A6E3BA; border:1px solid #6E260E; box-shadow:3px 3px 3px #6E260E;';
+			  document.getElementById('nav').style='background-color:#A6E3BA; box-shadow:3px 3px 3px #6E260E; border:1px solid #6E260E;';
+			  document.getElementById('button').style='background-color:#6E260E;';">
+			  Fairy Forest
+			  </button>
+			</li>
+			<li class="flex items-center p-1 text-sm gap-x-2 ">
+			  
+			  <button class="px-1 py-1 mx-1" type="button" 
+			  onclick="document.getElementById('bg').style='background-color:#000047; color:white;';
+			  document.getElementById('card').style='background-color:#000075; border:1px solid gold; box-shadow:3px 2px 5px gold;';
+			  document.getElementById('nav').style='background-color:#000075; border:1px solid gold; box-shadow:3px 2px 5px gold;';
+			  document.getElementById('button').style='background-color:#060647; border:1px solid gold;';">
+			  Golden Night
+			  </button>
+			</li>
+			<li class="flex items-center p-1 text-sm gap-x-2 ">
+			  
+			  <button class="px-1 py-1 mx-1" type="button" 
+			  onclick="document.getElementById('bg').style='background-color:#d3d3d3; color:black;';
+			  document.getElementById('card').style='background-color:#ADADAD; border:1px solid black; box-shadow:3px 2px 5px #525252;';
+			  document.getElementById('nav').style='background-color:#ADADAD; border:1px solid black; box-shadow:3px 2px 5px #525252;';
+			  document.getElementById('button').style='background-color:#525252; border:1px solid black;';">
+			  Stormy Grey
+			  </button>
+			</li>
+			<li class="flex items-center p-1 text-sm gap-x-2">
+			  
+			  <button class="px-1 py-1 mx-1" type="button" 
+			  onclick="document.getElementById('bg').style='';
+			  document.getElementById('card').style='background-color:#f2f2f2; box-shadow:3px 3px 3px #c4c4c4; border:1px solid #525252';
+			  document.getElementById('nav').style='background-color:#f2f2f2; box-shadow:3px 3px 3px #c4c4c4; border:1px solid #525252';
+			  document.getElementById('button').style='background-color:#242424';">
+			  Light
+			  </button>
+			</li>
+			<li
+			class="flex items-center p-1 text-sm gap-x-2 ">
+			  <button class="px-1 py-1 mx-1" type="button" onclick="document.getElementById('bg').style='background-color:#3b3b3b; color:white;';
+			  document.getElementById('card').style='background-color:#242424; box-shadow:4px 4px 3px #525252;';
+			  document.getElementById('nav').style='background-color:#242424; color:white; box-shadow:3px 3px 2px #525252;';
+			  document.getElementById('button').style='background-color:#3b3b3b';">
+			  Dark
+			  </button>
+			</li>
+		  </ul>
+		</div>
+		
+		<div class="w-fit z-[6] ml-auto lg:hidden">
+			<input type="checkbox" name="checkbox" value="checkbox" id="checkbox" class="hidden peer">
+			<label for="checkbox" class="lg:hidden p-3">
+				<i class="ri-menu-fill"></i>
+			</label>
+			
+			<div class="peer-checked:block  h-screen absolute right-0 left-0 hidden text-black bg-white py-3 px-2  w-full">
+				<ul class="flex flex-col gap-2 mt-2 mb-4 lg:mb-0 lg:mt-0 lg:flex-row lg:items-center lg:gap-6">
+					<li class="flex items-center p-1 text-sm gap-x-2">
+					  
+					  <button class="px-1 py-1 mx-1" type="button" 
+					  onclick="document.getElementById('bg').style='background-color:#F3E6C4; color:white;';
+					  document.getElementById('card').style='background-color:#DAA06D; box-shadow:4px 4px 3px #6E260E;';
+					  document.getElementById('nav').style='background-color:#DAA06D; color:white; box-shadow:3px 3px 2px #6E260E;';
+					  document.getElementById('button').style='background-color:#6E260E;';">
+					  Wood Cozy
+					  </button>
+					</li>
+					<li class="flex items-center p-1 text-sm gap-x-2 ">
+					  
+					  <button class="px-1 py-1 mx-1" type="button" 
+					  onclick="document.getElementById('bg').style='background-color:#e6ffff';
+					  document.getElementById('card').style='background-color:#B8E1FF; box-shadow:3px 3px 3px #004475;';
+					  document.getElementById('nav').style='background-color:#B8E1FF; box-shadow:3px 3px 3px #004475;';
+					  document.getElementById('button').style='background-color:#004475;';">
+					  Ocean
+					  </button>
+					</li>
+					<li class="flex items-center p-1 text-sm gap-x-2 ">
+					  
+					  <button class="px-1 py-1 mx-1" type="button" 
+					  onclick="document.getElementById('bg').style='background-color:#C6F1C6; color: #6E260E;';
+					  document.getElementById('card').style='background-color:#A6E3BA; border:1px solid #6E260E; box-shadow:3px 3px 3px #6E260E;';
+					  document.getElementById('nav').style='background-color:#A6E3BA; box-shadow:3px 3px 3px #6E260E; border:1px solid #6E260E;';
+					  document.getElementById('button').style='background-color:#6E260E;';">
+					  Forest
+					  </button>
+					</li>
+					<li class="flex items-center p-1 text-sm gap-x-2 ">
+					  
+					  <button class="px-1 py-1 mx-1" type="button" 
+					  onclick="document.getElementById('bg').style='background-color:#000047; color:white;';
+					  document.getElementById('card').style='background-color:#000075; border:1px solid gold; box-shadow:3px 2px 5px gold;';
+					  document.getElementById('nav').style='background-color:#000075; border:1px solid gold; box-shadow:3px 2px 5px gold;';
+					  document.getElementById('button').style='background-color:#060647; border:1px solid gold;';">
+					  Golden Night
+					  </button>
+					</li>
+					<li class="flex items-center p-1 text-sm gap-x-2 ">
+					  
+					  <button class="px-1 py-1 mx-1" type="button" 
+					  onclick="document.getElementById('bg').style='background-color:#d3d3d3; color:black;';
+					  document.getElementById('card').style='background-color:#ADADAD; border:1px solid black; box-shadow:3px 2px 5px #525252;';
+					  document.getElementById('nav').style='background-color:#ADADAD; border:1px solid black; box-shadow:3px 2px 5px #525252;';
+					  document.getElementById('button').style='background-color:#525252; border:1px solid black;';">
+					  Stormy Grey
+					  </button>
+					</li>
+					<li class="flex items-center p-1 text-sm gap-x-2">
+					  
+					  <button class="px-1 py-1 mx-1" type="button" 
+					  onclick="document.getElementById('bg').style='';
+					  document.getElementById('card').style='background-color:#f2f2f2; box-shadow:3px 3px 3px #c4c4c4; border:1px solid #525252';
+					  document.getElementById('nav').style='background-color:#f2f2f2; box-shadow:3px 3px 3px #c4c4c4; border:1px solid #525252';
+					  document.getElementById('button').style='background-color:#242424';">
+					  Light
+					  </button>
+					</li>
+					<li
+					class="flex items-center p-1 text-sm gap-x-2 ">
+					  <button class="px-1 py-1 mx-1" type="button" onclick="document.getElementById('bg').style='background-color:#3b3b3b; color:white;';
+					  document.getElementById('card').style='background-color:#242424; box-shadow:4px 4px 3px #525252;';
+					  document.getElementById('nav').style='background-color:#242424; color:white; box-shadow:3px 3px 2px #525252;';
+					  document.getElementById('button').style='background-color:#3b3b3b';">
+					  Dark
+					  </button>
+					</li>
+				  </ul>
+			</div>
+		</div>
+	  </div>
+	</nav>
+	
+	<main class="px-2">
+		<section class="">
+			<div id="card" class="relative flex flex-col my-6 mx-auto shadow-sm border border-slate-200 rounded-lg w-75 ">
+			  <div class="relative h-56 mx-2.5 mt-2.5 overflow-hidden text-white rounded-md ">
+				<img  src="https://images.unsplash.com/photo-1540553016722-983e48a2cd10?ixlib=rb-1.2.1&amp;ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&amp;auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="card-image" class="w-full h-full object-cover" />
+			  </div>
+			  <div class="px-4 pb-4">
+				<h6 class="mb-2 text-xl font-semibold">
+				  Website Review Check
+				</h6>
+				<p class=" leading-normal font-light">
+				  The place is close to Barceloneta Beach and bus stop just 2 min by walk
+				  and near to &quot;Naviglio&quot; where you can enjoy the main night life in
+				  Barcelona.
+				</p>
+			  </div>
+			  <div class="px-4 pb-4 pt-0 mt-2">
+				<button id="button" class="rounded-md bg-slate-800 py-2 px-4 border border-transparent text-center text-sm text-white transition-all shadow-md hover:shadow-lg focus:bg-slate-700 focus:shadow-none active:bg-slate-700 hover:bg-slate-700 active:shadow-none disabled:pointer-events-none disabled:opacity-50 disabled:shadow-none" type="button">
+				  Read more
+				</button>
+			  </div>
+			</div>  
+		</section>
+	</main>
+  </body>
+</html>
